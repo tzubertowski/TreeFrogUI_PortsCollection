@@ -109,6 +109,9 @@
 [submodule "ports/castleofdemon/source"]
 	path = ports/castleofdemon/source
 	url = https://github.com/Kryptikone316/castle-of-demon-port.git
+[submodule "ports/epiphany/source"]
+	path = ports/epiphany/source
+	url = https://github.com/Kryptikone316/epiphany-port.git
 [submodule "ports/crossy/source"]
 	path = ports/crossy/source
 	url = https://github.com/Kryptikone316/crossy-clone-port.git
