@@ -11,7 +11,7 @@ archives.
 
 ## Supported ports
 
-Currently this repo has 46 available ports, as showed on the tables bellow.
+Currently this repo has 47 available ports, as showed on the tables bellow.
 
 ### Standalone ports
 
@@ -35,12 +35,13 @@ Currently this repo has 46 available ports, as showed on the tables bellow.
   <tr>
     <td align="center"><a href="docs/setup/gweled.md"><img src="ports/gweled/boxart.png" width="150" alt="Gweled floppy box art"><br><strong>Gweled</strong></a></td>
     <td align="center"><a href="docs/setup/hexahop.md"><img src="ports/hexahop/boxart.png" width="150" alt="Hex-a-hop floppy box art"><br><strong>Hex-a-hop</strong></a></td>
+    <td align="center"><a href="docs/setup/jdefense.md"><img src="ports/jdefense/boxart.png" width="150" alt="jDefense floppy box art"><br><strong>jDefense</strong></a></td>
     <td align="center"><a href="docs/setup/minesperfect.md"><img src="ports/minesperfect/boxart.png" width="150" alt="Mines-Perfect floppy box art"><br><strong>Mines-Perfect</strong></a></td>
     <td align="center"><a href="docs/setup/nikwi.md"><img src="ports/nikwi/boxart.png" width="150" alt="Nikwi Deluxe floppy box art"><br><strong>Nikwi Deluxe</strong></a></td>
     <td align="center"><a href="docs/setup/sdlzombies.md"><img src="ports/sdlzombies/boxart.png" width="150" alt="SDL Zombies floppy box art"><br><strong>SDL Zombies</strong></a></td>
-    <td align="center"><a href="docs/setup/froggytux.md"><img src="ports/froggytux/boxart.png" width="150" alt="SuperTux floppy box art"><br><strong>SuperTux</strong></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="docs/setup/froggytux.md"><img src="ports/froggytux/boxart.png" width="150" alt="SuperTux floppy box art"><br><strong>SuperTux</strong></a></td>
     <td align="center"><a href="docs/setup/tinystg.md"><img src="ports/tinystg/boxart.png" width="150" alt="TinySTG floppy box art"><br><strong>TinySTG</strong></a></td>
     <td align="center"><a href="docs/setup/tubularix.md"><img src="ports/tubularix/boxart.png" width="150" alt="Tubularix floppy box art"><br><strong>Tubularix</strong></a></td>
     <td align="center"><a href="docs/setup/froggytuxracer.md"><img src="ports/froggytuxracer/boxart.png" width="150" alt="Tux Racer floppy box art"><br><strong>Tux Racer</strong></a></td>
