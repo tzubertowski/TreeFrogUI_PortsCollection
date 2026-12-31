@@ -1,0 +1,50 @@
+SMASH 64 PARA SF3100 Y R36HD CON TREEFROGUI
+===========================================
+INSTALAR
+1. Copia la carpeta "roms" a la raiz de la micro SD y acepta combinar.
+2. Copia TU ROM dentro de roms/ports/smash64/ (vale cualquier nombre).
+3. En la consola: Ports > Super Smash Bros 64.
+
+LA ROM
+Tiene que ser Super Smash Bros. de Nintendo 64, version de Estados Unidos (USA),
+original y sin modificar, de 16 MB. Vale en formato .z64, .n64 o .v64 (si esta
+en .zip, descomprimela antes). NO sirven Smash Remix ni las versiones de Europa,
+Japon o Australia.
+SHA1 en formato .z64: e2929e10fccc0aa84e5776227e798abc07cedabf
+Este paquete NO incluye la ROM ni sus texturas, modelos, musica o voces.
+
+CONTROLES (por el nombre del boton)
+Cruceta o stick   moverse, agacharse       A        atacar / aceptar
+X / Y             saltar                   B        ataque especial / volver
+L o L2            escudo (Z)               R o R2   agarrar
+START             pausa                    SELECT   burla (L)
+Smash: direccion + A a la vez.   Rodar: escudo + direccion.
+Stick derecho (si tu consola lo tiene): saltar, como los botones C.
+
+MODOS
+Un jugador y VS contra la CPU, sin internet. Un solo control: los otros tres
+jugadores los pone la maquina (en VS, cambia la ficha del jugador a CPU).
+
+IDIOMAS
+La primera vez sale un menu para elegir idioma (trae ingles y espanol). Tu eleccion
+queda en roms/ports/smash64/language_set.txt: borra ese archivo para volver a elegir.
+Para agregar otro idioma mira language/README.txt: basta con traducir un archivo.
+Se traducen los letreros de los menus. Los nombres, las fichas de los personajes y las
+letras grandes de la pelea (GO!, GAME SET) quedan como en tu ROM.
+
+GUARDADO
+Se guarda solo en smash64_partida.sra, en esta carpeta. Los estados de guardado
+del menu de la consola no funcionan con este port.
+
+SI FALLA
+Manda smash64_log.txt (en esta carpeta): dice que paso, si la ROM es la original
+y a que velocidad va. Si algo se ve mal, manda tambien una foto.
+
+CREDITOS
+Super Smash Bros. es de Nintendo y HAL Laboratory. Basado en BattleShip (JRickey
+y colaboradores, licencia MIT) y en la descompilacion ssb-decomp-re. El dibujado,
+la carga de la ROM y el sonido para esta consola son nuevos. Es para uso
+personal: no lo publiques ni lo subas junto con la ROM. Letras: GNU Unifont.
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de super mario 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal

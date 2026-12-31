@@ -1,0 +1,46 @@
+SUPER MARIO 64 FOR SF3100 AND R36HD WITH TREEFROGUI
+==================================================
+INSTALL
+1. Copy the "roms" folder to the root of your micro SD card and choose merge/overwrite.
+2. Copy YOUR ROM inside roms/ports/sm64/ (any file name works).
+3. On the console: Ports > Super Mario 64.
+
+THE ROM
+It must be the United States (USA) version, original and unmodified, 8 MB.
+Supports .z64, .n64, or .v64 formats (if it is in a .zip file, extract it first).
+MD5 in .z64 format: 20b854b239203baf6c961b850a4a51a2
+This package does NOT include the ROM or its textures, models, music, or dialogue.
+
+CONTROLS
+D-Pad or stick    move Mario             A   jump
+B                 punch / grab           L   crouch (Z)
+R                 camera (R)             START   pause
+Y / X             rotate camera left / right
+SELECT + D-Pad    the four C-buttons (up = first-person view)
+
+LANGUAGES
+On first launch, a menu appears to choose your language (includes English and Spanish).
+Your choice is saved in roms/ports/sm64/language_set.txt: delete this file to choose again.
+To add another language, check language/README.txt: you just need to translate one file.
+In Spanish, character dialogues are shortened versions written specifically for this
+port, not the official translation.
+
+SAVING
+Progress is saved automatically, just like in the original, when collecting a star
+and choosing to save. The file is sm64_partida.eep, located in this folder. Console menu
+save states do not work with this port.
+
+TROUBLESHOOTING
+Send the sm64_log.txt file from this folder: it shows what happened and the frame rate/speed.
+
+CREDITS
+Super Mario 64 belongs to Nintendo. Based on the sm64 decompilation (n64decomp),
+sm64-port, its DOS branch (fgsfdsfgs), sm64coopdx (ROM data offsets), and
+n64-fast3d-engine (license included). For personal use only: do not publish or
+upload it together with the ROM. Fonts for other alphabets: GNU Unifont.
+
+DEVELOPMENT
+humbertinione on GitHub as the lead developer of this Super Mario 64 port project,
+alongside MartStartIV on GitHub as beta tester, providing guidance and bug-fix
+suggestions during development adapted for clone handhelds supporting TreeFrogUI.
+AI was used to assist in the development of the port itself.

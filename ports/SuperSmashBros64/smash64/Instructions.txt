@@ -1,0 +1,53 @@
+SMASH 64 FOR SF3100 AND R36HD WITH TREEFROGUI
+===========================================
+INSTALL
+1. Copy the "roms" folder to the root of your micro SD card and choose merge/overwrite.
+2. Copy YOUR ROM inside roms/ports/smash64/ (any file name works).
+3. On the console: Ports > Super Smash Bros 64.
+
+THE ROM
+It must be Super Smash Bros. for Nintendo 64, United States (USA) version,
+original and unmodified, 16 MB. Supports .z64, .n64, or .v64 formats (if it is
+in a .zip file, extract it first). Smash Remix and Europe, Japan, or Australia
+versions will NOT work.
+SHA1 in .z64 format: e2929e10fccc0aa84e5776227e798abc07cedabf
+This package does NOT include the ROM or its textures, models, music, or voices.
+
+CONTROLS (by button name)
+D-Pad or stick    move, crouch             A        attack / confirm
+X / Y             jump                     B        special attack / back
+L or L2           shield (Z)               R or R2  grab
+START             pause                    SELECT   taunt (L)
+Smash attack: direction + A at the same time.   Roll: shield + direction.
+Right stick (if your console has one): jump, like the C-buttons.
+
+MODES
+Single-player and VS against CPU, no online play. Single controller only: the other
+three players are controlled by the CPU (in VS mode, switch the player slot to CPU).
+
+LANGUAGES
+On first launch, a menu appears to choose your language (includes English and Spanish).
+Your choice is saved in roms/ports/smash64/language_set.txt: delete this file to choose again.
+To add another language, check language/README.txt: you just need to translate one file.
+Menu labels are translated. Character names, character bios/profiles, and large
+in-battle text (GO!, GAME SET) remain as they appear in your ROM.
+
+SAVING
+Progress is saved automatically in smash64_partida.sra, located in this folder. Console
+menu save states do not work with this port.
+
+TROUBLESHOOTING
+Send smash64_log.txt (in this folder): it shows what happened, if the ROM is original,
+and at what speed it runs. If something looks wrong, send a photo as well.
+
+CREDITS
+Super Smash Bros. belongs to Nintendo and HAL Laboratory. Based on BattleShip (JRickey
+and contributors, MIT license) and the ssb-decomp-re decompilation. Rendering,
+ROM loading, and sound for this console are new. For personal use only:
+do not publish or upload it together with the ROM. Fonts: GNU Unifont.
+
+DEVELOPMENT
+humbertinione on GitHub as the lead developer of this Super Smash Bros. 64 port project,
+alongside MartStartIV on GitHub as beta tester, providing guidance and bug-fix
+suggestions during development adapted for clone handhelds supporting TreeFrogUI.
+AI was used to assist in the development of the port itself.

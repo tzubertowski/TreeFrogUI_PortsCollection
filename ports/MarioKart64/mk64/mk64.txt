@@ -1,0 +1,1 @@
+Este archivo es para abrir el juego. No lo borres. Pon tu ROM en esta misma carpeta.

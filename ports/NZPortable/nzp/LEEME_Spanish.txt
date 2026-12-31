@@ -1,0 +1,106 @@
+NAZI ZOMBIES: PORTABLE PARA SF3100 Y R36HD CON TREEFROGUI
+==========================================================
+INSTALAR
+1. Copia la carpeta "roms" a la raiz de la micro SD y acepta combinar.
+2. En la consola: Ports > NZ Portable. No hace falta ninguna ROM.
+"NZ Portable HD" es el mismo juego a 640x480: se ve mejor pero va mas lento.
+
+CONTROLES
+El juego reconoce la consola y pone los botones segun esten en ella.
+
+                      SF3100 (A abajo)      R36HD (B abajo)
+Mirar arriba          Y                     X
+Mirar abajo           A                     B
+Mirar izquierda       X                     Y
+Mirar derecha         B                     A
+Granada               SELECT + B            SELECT + A
+Cuchillo              SELECT + A            SELECT + B
+Granada especial      SELECT + Y            SELECT + X
+Recargar / usar       SELECT + X            SELECT + Y
+
+Igual en las dos:
+Cruceta  moverse (arriba dos veces = correr, abajo dos veces = agacharse)
+R  disparar        L  apuntar        R2  cuchillo
+L2  recargar; dejandolo pulsado: comprar, abrir y reparar
+SELECT  cambiar de arma       START  pausa
+SELECT + cruceta: arriba saltar, abajo agacharse, izquierda correr,
+                  derecha marcador
+En los menus: A acepta y B vuelve.
+
+Si los botones salieran cambiados: CONFIGURATION > CONTROLS > BUTTON LAYOUT.
+Para poner cada accion donde quieras: CONFIGURATION > CONTROLS > BINDINGS.
+
+OPCIONES (archivo opciones.txt)
+-res 320   resolucion: 320 (rapida), 400, 512 o 640 (nitida, mas lenta)
+-fps 30    30 o 60
+-brillo 7  de 1 (oscuro) a 10 (claro)
+-detalle auto  si va lento baja solo la definicion de las texturas, y la vuelve a
+               subir cuando sobra velocidad (los colores no cambian). Para
+               dejarla fija: de 1 (mas rapido) a 5 (mas nitido).
+-idioma auto  usa el que elegiste en el menu. Con es, pt, en... queda fijo.
+
+IDIOMAS
+La primera vez sale un menu para elegir idioma (trae ingles y espanol, y portugues). Tu eleccion
+queda en roms/ports/nzp/language_set.txt: borra ese archivo para volver a elegir.
+Para agregar otro idioma mira language/README.txt: basta con traducir un archivo.
+
+INTERNET POR CABLE OTG
+Necesitas: un celular Android con datos o WiFi, un adaptador OTG y su cable USB.
+1. Conecta el adaptador OTG en el puerto USB-C OTG de la consola y de ahi el
+   cable al celular.
+2. En el celular: Ajustes > Zona WiFi / Compartir internet > "Compartir por USB"
+   (tambien se llama Anclaje de USB o USB tethering). Activalo CON el cable ya
+   puesto.
+3. En el juego: COOPERATIVE > USB INTERNET, y pulsa A para ponerlo en ON.
+   Abajo dira "Internet listo" con una direccion.
+Si dice "Sin celular en el cable OTG", prueba el otro puerto, otro cable o un hub
+OTG con alimentacion. Algunos adaptadores USB a cable de red tambien pueden
+servir (los que usan CDC-ECM o NCM).
+iPhone no sirve. Bluetooth tampoco: el sistema de la consola no lo trae.
+
+JUGAR ONLINE: ELIGE UNA FORMA
+Abre red.txt en la PC y quita el "#" de la linea que toque.
+
+A) Contra una PC (lo mas facil). La PC crea la partida con el NZ:Portable normal
+   (COOPERATIVE > WI-FI LAN > HOST GAME).
+   - Escribe en red.txt:   pc = IP de esa PC
+   - En la misma casa, con el celular en ese WiFi: la IP es la que sale en la PC
+     con el comando ipconfig (192.168...).
+   - Desde otra casa: la IP publica de la PC, con el puerto UDP 26000 abierto en
+     el router. Con algunos routers u operadores no basta con eso.
+   En la consola: COOPERATIVE > PLAY ONLINE > JOIN GAME.
+
+B) Entre consolas (SF3100 con R36HD o con otra SF3100). Hace falta un rele: un
+   programa pequeno en una PC que une a todos.
+   1. En la PC abre "para la PC/abrir_rele.bat" (necesita Python) y dejalo abierto.
+      Si Windows pregunta, permite el acceso a la red.
+   2. En el red.txt de CADA consola:
+         rele = IP de la PC:27000
+         sala = AMIGOS          (igual en todas)
+   3. Una consola: PLAY ONLINE > HOST GAME. Las demas: JOIN GAME.
+   Si estan en casas distintas, usa la IP publica de la PC y abre en su router el
+   puerto UDP 27000. No abras puertos en un router que no sea tuyo.
+   La version normal de PC no entra por el rele, solo las consolas.
+
+Tu nombre se cambia en red.txt (nombre = ...) o en COOPERATIVE > PLAYER NAME.
+Todos deben tener la misma version de NZ:Portable.
+
+SI FALLA
+La primera vez comprueba que nzp.pak se copio bien (unos segundos). Si dice que
+esta danado o incompleto, copia otra vez la carpeta nzp y expulsa la SD antes de
+sacarla.
+Manda el archivo nzp_log.txt de la carpeta nzp. Dice que paso, a que velocidad
+va y, si activaste internet, que celular encontro y en que paso se quedo.
+
+CREDITOS Y LICENCIAS
+Nazi Zombies: Portable es de NZ:P Team (https://github.com/nzp-team). No es un
+producto oficial de ellos ni de Activision.
+Motor: vril-engine, version a66caa3, licencia GPL v2, modificado para esta
+consola el 30-12-2026 (pantalla, color, sonido, controles, red por USB y correcciones).
+El codigo modificado esta en NZPortable_codigo_fuente.zip.
+Mapas, modelos, sonidos y texturas: NZ:P Team, licencia CC BY-SA 4.0. Cambios:
+reunidos en un solo archivo y sonidos convertidos a 22 kHz y 8 bits.
+MP3: minimp3 (CC0). Letras de otros alfabetos: GNU Unifont (GPL v2). Las licencias estan en la carpeta "licencias".
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de super mario 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal

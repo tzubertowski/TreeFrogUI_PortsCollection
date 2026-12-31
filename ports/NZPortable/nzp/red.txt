@@ -1,0 +1,13 @@
+# RED DE NZ PORTABLE (abre este archivo con el Bloc de notas)
+# Quita el "#" del principio de la linea que quieras usar.
+
+# Tu nombre en la partida (hasta 15 letras)
+#nombre = Jugador
+
+# IP de la PC o consola donde esta creada la partida (puedes poner hasta 8 lineas)
+#pc = 192.168.1.50
+
+# Rele: para jugar entre consolas que estan en redes distintas (ver LEEME.txt)
+#rele = 192.168.1.50:27000
+# Nombre de la sala: el mismo en todas las consolas (hasta 8 letras o numeros)
+#sala = AMIGOS

@@ -1,0 +1,43 @@
+SUPER MARIO 64 PARA SF3100 Y R36HD CON TREEFROGUI
+==================================================
+INSTALAR
+1. Copia la carpeta "roms" a la raiz de la micro SD y acepta combinar.
+2. Copia TU ROM dentro de roms/ports/sm64/ (vale cualquier nombre).
+3. En la consola: Ports > Super Mario 64.
+
+LA ROM
+Tiene que ser la version de Estados Unidos (USA), original y sin modificar, de
+8 MB. Vale en formato .z64, .n64 o .v64 (si esta en .zip, descomprimela antes).
+MD5 en formato .z64: 20b854b239203baf6c961b850a4a51a2
+Este paquete NO incluye la ROM ni sus texturas, modelos, musica o dialogos.
+
+CONTROLES
+Cruceta o stick   mover a Mario          A   saltar
+B   golpear / agarrar                    L   agacharse (Z)
+R   camara (R)                           START   pausa
+Y / X   girar camara izquierda / derecha
+SELECT + cruceta   los cuatro botones C (arriba = primera persona)
+
+IDIOMAS
+La primera vez sale un menu para elegir idioma (trae ingles y espanol). Tu eleccion
+queda en roms/ports/sm64/language_set.txt: borra ese archivo para volver a elegir.
+Para agregar otro idioma mira language/README.txt: basta con traducir un archivo.
+En espanol, los mensajes de los personajes son versiones cortas escritas para este
+port, no la traduccion oficial.
+
+GUARDADO
+Se guarda solo, como en el original, al conseguir una estrella y elegir guardar.
+El archivo es sm64_partida.eep, en esta carpeta. Los estados de guardado del
+menu de la consola no funcionan con este port.
+
+SI FALLA
+Manda el archivo sm64_log.txt de esta carpeta: dice que paso y la velocidad.
+
+CREDITOS
+Super Mario 64 es de Nintendo. Basado en la descompilacion sm64 (n64decomp),
+sm64-port, su rama para DOS (fgsfdsfgs), sm64coopdx (direcciones de los datos en
+la ROM) y n64-fast3d-engine (licencia incluida). Es para uso personal: no lo
+publiques ni lo subas junto con la ROM. Letras de otros alfabetos: GNU Unifont.
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de super mario 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal

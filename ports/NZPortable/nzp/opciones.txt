@@ -1,0 +1,1 @@
+-res 320 -fps 30 -brillo 7 -detalle auto -idioma auto

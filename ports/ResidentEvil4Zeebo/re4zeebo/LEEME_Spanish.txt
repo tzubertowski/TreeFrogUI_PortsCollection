@@ -1,0 +1,54 @@
+RESIDENT EVIL 4: ZEEBO EDITION - port para SF3100 y R36HD (TreeFrogUI y X7 Game)
+==============================================================
+
+INSTALAR
+1. Copia la carpeta "roms" de este zip a la raiz de la microSD (combinar carpetas).
+2. De TU copia del juego de Zeebo, copia la carpeta "mod" completa dentro de
+   roms/ports/re4zeebo/ . Debe quedar asi:
+      roms/ports/re4zeebo/mod/276675/bio4_brew.mod   (y los 14 archivos .h2z)
+3. En la consola: Games > Ports > Resident Evil 4 Zeebo.
+
+CONTROLES
+  Cruceta / stick  moverse y girar        R (mantener)  apuntar
+  A                confirmar / disparar   L (mantener)  cuchillo
+  B                cancelar               X             estado e inventario
+  Start            opciones de la mision  Y             boton 3 del Zeebo
+
+IDIOMAS
+  La primera vez sale un menu para elegir idioma: ingles, espanol o portugues (original).
+  Para cambiarlo pulsa SELECT en la pantalla de titulo, o borra el archivo
+  roms/ports/re4zeebo/language_set.txt.
+  Para agregar otro idioma mira language/README.txt: basta con traducir un archivo.
+  Tus archivos del juego no se modifican; las partidas sirven en todos los idiomas.
+  Los textos dibujados dentro de imagenes siguen en portugues.
+
+VELOCIDAD (version 4)
+  El juego mide solo si la consola llega. Si no llega, dibuja el 3D con la mitad de
+  filas, suavizadas, y texturas mas ligeras; textos y marcador siguen nitidos.
+
+OPCIONES (menu de picoarch > opciones del nucleo)
+  Resolucion interna: 320x240 es la mas rapida. Las otras son mas nitidas y lentas.
+  Salto de cuadros: "auto" deja de dibujar un cuadro si la consola se atrasa.
+  Detalle 3D: "auto" decide solo; "high" siempre completo; "fast" siempre rapido.
+  Musica: "off" ahorra memoria y algo de CPU.
+
+SI ALGO FALLA (version 4)
+  Cada vez que el juego se cierra solo, el siguiente intento usa una configuracion mas segura:
+  1) normal  2) sin musica  3) sin recompilador (lento)  4) sin ninguno de los dos.
+  Archivos para averiguar la causa:
+      re4zeebo/re4z_consola.txt
+      re4z_log.txt   (junto a bio4_brew.mod)
+  Para volver al modo normal, borra "re4z_intento.txt" (junto a bio4_brew.mod).
+  La partida se guarda en "re4z_save.dat", en la misma carpeta.
+
+CREDITOS
+  Resident Evil 4 es de Capcom. Este paquete no incluye archivos del juego.
+  Referencia de la capa BREW: biohazard4ze-3ds, de KiddRwxSsj.
+  Traduccion al ingles y sistema de textos: biohazard4ze-3ds, de KiddRwxSsj.
+  Traduccion al espanol: hecha con ayuda de IA (Claude) para esta version.
+  Musica: TinySoundFont (Bernhard Schelling, MIT) y GeneralUser GS (S. Christian Collins),
+  reducido a los instrumentos que usa el juego.
+  Letra del menu de idiomas: GNU Unifont.
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de super mario 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal

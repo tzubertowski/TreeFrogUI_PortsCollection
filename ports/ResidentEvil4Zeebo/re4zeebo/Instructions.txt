@@ -1,0 +1,57 @@
+RESIDENT EVIL 4: ZEEBO EDITION - port for SF3100 and R36HD (TreeFrogUI and X7 Game)
+==============================================================
+
+INSTALL
+1. Copy the "roms" folder from this zip to the root of your microSD card (merge folders).
+2. From YOUR copy of the Zeebo game, copy the entire "mod" folder inside
+   roms/ports/re4zeebo/ . The folder structure should look like this:
+      roms/ports/re4zeebo/mod/276675/bio4_brew.mod   (and the 14 .h2z files)
+3. On the console: Games > Ports > Resident Evil 4 Zeebo.
+
+CONTROLS
+  D-Pad / stick    move and turn          R (hold)      aim
+  A                confirm / shoot        L (hold)      knife
+  B                cancel                 X             status and inventory
+  Start            mission options        Y             Zeebo button 3
+
+LANGUAGES
+  On first launch, a menu appears to choose your language: English, Spanish, or Portuguese (original).
+  To change it, press SELECT on the title screen, or delete the file
+  roms/ports/re4zeebo/language_set.txt.
+  To add another language, check language/README.txt: you just need to translate one file.
+  Your original game files are not modified; save files work across all languages.
+  Text baked into images/graphics remains in Portuguese.
+
+PERFORMANCE (version 4)
+  The game automatically benchmarks if the console keeps up. If it falls behind, it renders 3D
+  with half the scanlines (smoothed) and lighter textures; text and HUD remain sharp.
+
+OPTIONS (picoarch menu > core options)
+  Internal resolution: 320x240 is the fastest. Higher options are sharper but slower.
+  Frameskip: "auto" skips rendering a frame if the console lags behind.
+  3D Detail: "auto" decides automatically; "high" always full detail; "fast" always fast.
+  Music: "off" saves RAM and some CPU usage.
+
+TROUBLESHOOTING (version 4)
+  Every time the game crashes, the next launch uses a safer fallback configuration:
+  1) normal  2) no music  3) no recompiler (slow)  4) neither (no music + no recompiler).
+  Files to check the cause of a crash:
+      re4zeebo/re4z_consola.txt
+      re4z_log.txt   (next to bio4_brew.mod)
+  To return to normal mode, delete "re4z_intento.txt" (next to bio4_brew.mod).
+  Progress is saved in "re4z_save.dat", located in the same folder.
+
+CREDITS
+  Resident Evil 4 belongs to Capcom. This package does not include any game files.
+  BREW compatibility layer reference: biohazard4ze-3ds, by KiddRwxSsj.
+  English translation and text system: biohazard4ze-3ds, by KiddRwxSsj.
+  Spanish translation: created with AI assistance (Claude) for this release.
+  Music: TinySoundFont (Bernhard Schelling, MIT) and GeneralUser GS (S. Christian Collins),
+  trimmed down to the instruments used by the game.
+  Language menu font: GNU Unifont.
+
+DEVELOPMENT
+humbertinione on GitHub as the lead developer of this Resident Evil 4: Zeebo Edition port project,
+alongside MartStartIV on GitHub as beta tester, providing guidance and bug-fix
+suggestions during development adapted for clone handhelds supporting TreeFrogUI.
+AI was used to assist in the development of the port itself.

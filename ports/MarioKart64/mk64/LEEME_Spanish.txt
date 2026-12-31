@@ -1,0 +1,68 @@
+MARIO KART 64 + MODS PARA SF3100 Y R36HD CON TREEFROGUI
+======================================================
+INSTALAR
+1. Copia la carpeta "roms" a la raiz de la micro SD y acepta combinar.
+2. Copia TU ROM dentro de roms/ports/mk64/ (vale cualquier nombre).
+3. En la consola: Ports > Mario Kart 64.
+
+LA ROM
+Tiene que ser Mario Kart 64 de Nintendo 64, version de Estados Unidos (USA),
+original y sin modificar, de 12 MB. Vale en formato .z64, .n64, .v64 o .zip, con
+cualquier nombre. NO sirven las de Europa o Japon, ni las
+ROM con hacks (Amped Up, Hooting Time, OverKart...).
+SHA1 en formato .z64: 579c48e211ae952530ffc8738709f078d5dd215e
+Este paquete NO incluye la ROM ni sus texturas, musica, pistas o voces.
+
+CONTROLES (por el nombre del boton)
+Cruceta o stick   manejar                  A        acelerar / aceptar
+B                 frenar, reversa / volver X, L, L2 usar objeto (Z)
+R o R2            saltar y derrapar        Y        mapa y marcador
+SELECT            camara cerca o lejos     START    pausa
+
+MENU DE MODS (sale al abrir el juego, en el idioma que elegiste)
+Arriba y abajo eligen; izquierda y derecha cambian; START juega; B quita todos.
+Mods              Activados o Desactivados: apagados, es el juego original y lo que
+                  elegiste queda guardado para otra vez
+Velocidad         Normal, 200cc o 250cc
+Pistas en espejo  todas las pistas con izquierda y derecha cambiadas
+Rivales           Normales, Faciles o Dificiles
+Objetos           Normales, Al azar, Los mejores, Sin fin o Sin objetos
+Vidas             Sin limite, 3 vidas o 1 vida: cada golpe quita una; si te
+                  quedas sin vidas, la carrera empieza otra vez (1 jugador)
+Tamano de karts   Normal, Diminutos o Gigantes (solo cambia el dibujo)
+Gravedad          Normal o De la Luna
+Copa Extra        abre el modo EXTRA sin tener que ganarlo
+Idioma            los textos, segun los archivos de la carpeta language
+Se pueden combinar. Lo que elijas queda en mk64_mods.txt.
+
+IDIOMAS
+La primera vez sale un menu para elegir idioma (trae ingles y espanol). Tu eleccion
+queda en roms/ports/mk64/language_set.txt: borra ese archivo para volver a elegir.
+Para agregar otro idioma mira language/README.txt: basta con traducir un archivo.
+
+GUARDADO
+Se guarda solo en mk64_partida.eep. Con mods de velocidad, rivales, objetos o
+gravedad usa otra partida (mk64_partida_mods.eep), para no mezclar los records.
+Los fantasmas de contrarreloj no se guardan al apagar. Los estados de guardado
+del menu de la consola no funcionan con este port.
+
+2 JUGADORES
+Hace falta un segundo control que tu consola reconozca.
+
+SI FALLA
+Si en la carrera solo se ve el cielo, espera unos 20 segundos: el juego prueba
+arreglos solo. Si no lo logra sale un cuadro con letras: sacale una foto.
+Si el juego se cierra mal sale una pantalla roja: sacale una foto.
+Manda mk64_log.txt (en esta carpeta): dice que paso, si la ROM es la original y
+a que velocidad va. Si algo se ve mal, manten SELECT y pulsa L2: guarda la imagen
+en esta carpeta como mk64_foto_01.bmp. Mandala junto con el log.
+
+CREDITOS
+Mario Kart 64 es de Nintendo. Basado en la descompilacion n64decomp/mk64, con
+SpaghettiKart (HarbourMasters) como referencia. El dibujado, la carga de la ROM,
+el sonido, los mods y las traducciones de este port son nuevos. Letras de otros
+alfabetos: GNU Unifont. Es para uso
+personal: no lo publiques ni lo subas junto con la ROM.
+
+DESARROLLO
+humbertinione en GitHub como desarrollador principal del proyecto port de mario kart 64 al igual que MartStartIV en GitHub como beta tester, indicaciones e sugerencia de soluciones de errores dentro del desarrollo adaptado para las clones que soporte TreeFrogUI, se utilizo IA para el desarrollo de port como tal

@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 humbertinione and MartStartIV in GitHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+THIRD-PARTY NOTICES & INTELLECTUAL PROPERTY DISCLAIMER
+================================================================================
+
+1. Original Game Assets (Nintendo):
+   "Mario Kart 64" and all related characters, names, graphics, textures,
+   3D models, tracks, audio, music, and voice samples are registered trademarks
+   and copyrighted intellectual property of Nintendo Co., Ltd.
+   This Software does NOT include any copyrighted assets or ROM files. Users
+   must provide their own legally obtained copy of the original game ROM.
+
+2. SpaghettiKart (HarbourMasters):
+   Portions of this project reference or derive from SpaghettiKart by
+   HarbourMasters, licensed under the MIT License.
+
+3. Mario Kart 64 Decompilation (n64decomp/mk64):
+   Based on the community decompilation project n64decomp/mk64.
+
+4. GNU Unifont:
+   This distribution includes glyphs from GNU Unifont, licensed under the
+   SIL Open Font License (OFL) 1.1 and GNU General Public License (GPL) v2+
+   with the GNU Font Embedding Exception.
