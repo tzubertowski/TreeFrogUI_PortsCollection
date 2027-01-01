@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "four-or-fail",
+  "name": "Four or Fail",
+  "launcher": "Four or Fail.sh",
+  "launch": {
+    "type": "libretro",
+    "binary": "four_or_fail_libretro.so",
+    "content": "Four or Fail.txt"
+  },
+  "required_file_sets": [],
+  "setup_guide": "docs/setup/four-or-fail.md",
+  "setup_guide_url": "https://github.com/tzubertowski/TreeFrogUI_PortsCollection/blob/main/docs/setup/four-or-fail.md"
+}
